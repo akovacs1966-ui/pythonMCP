@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "calculator-mcp": {
+      "command": "uv",
+      "args": [
+        "--directory",
+        "C:\\4IG\\kepzes\\UdemyAiAgents\\pythonMCP",
+        "run",
+        "python",
+        "-m",
+        "calculator_mcp.server"
+      ]
+    }
+  }
+}

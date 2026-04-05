@@ -1,0 +1,16 @@
+{
+  "servers": {
+    "calculator-mcp": {
+      "type": "stdio",
+      "command": "uv",
+      "args": [
+        "--directory",
+        "${workspaceFolder}",
+        "run",
+        "python",
+        "-m",
+        "calculator_mcp.server"
+      ]
+    }
+  }
+}
